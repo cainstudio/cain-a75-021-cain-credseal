@@ -1,0 +1,21 @@
+{
+  "artifacts": {
+    "findings.json": {
+      "bytes": 18112,
+      "sha256": "c40fbd6d7ff3c851c4f95259fcf78b4bed3e73495364fccd43eba5774ab643f9"
+    },
+    "report.md": {
+      "bytes": 2472,
+      "sha256": "8cc517fa903b1aa6f7f3da5d7206f66f9596d4f6284807feac02801a603eaf63"
+    }
+  },
+  "created_at": "2026-12-04T11:14:17Z",
+  "engine": "jit_credentials",
+  "engine_module": "cain_a75_engines/credentialreview/engine.py",
+  "name": "Agent Credential Review",
+  "note": "SHA-256 integrity record only. Not a signature, not an attestation, not a certification. For a signed record use KEYSTONE or the CAIN-42 evidence paths.",
+  "schema": "cain42.agentic75.delivery.v1",
+  "signed": false,
+  "sku": "CAIN-A75-021",
+  "status": "DELIVERABLE"
+}
